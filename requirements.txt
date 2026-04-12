@@ -1,0 +1,4 @@
+open ai
+langchain
+faiss-cpu
+pypdf
